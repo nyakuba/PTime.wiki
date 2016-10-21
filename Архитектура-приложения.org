@@ -1,0 +1,7 @@
+* Разработка архитектуры приложения
+
+TreeBuilder создает AST, которое упаковывается в Program и подается на вход Interpreter.
+
+Interpreter обходит AST и вызывает функции Android.
+
+[[https://pp.vk.me/c637824/v637824283/16dbf/f3nkCqfN75E.jpg]]
